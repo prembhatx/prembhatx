@@ -51,7 +51,6 @@ I enjoy experimenting with code, exploring scientific datasets and building proj
 
 Programming
 
-"
 <h2 align="center">⚡ TECH ARSENAL</h2>
 
 <h3 align="center">Programming Languages</h3>
