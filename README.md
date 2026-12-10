@@ -1,9 +1,6 @@
 👨‍💻 Prem Bhatt
 
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=220&section=header&text=PREM%20BHATT&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Code%20%7C%20Explore%20%7C%20Discover&descAlignY=60&descSize=18" /><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=800&color=00D4FF&center=true&vCenter=true&width=700&lines=BCA+Student+%F0%9F%8E%93;Aspiring+Space+Data+Scientist+%F0%9F%8C%8C;Cybersecurity+Enthusiast+%F0%9F%94%90;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Building+Ideas+Into+Reality+%E2%9A%A1" /><br/>"Profile Views" (https://komarev.com/ghpvc/?username=prembhatx&color=00d4ff&style=for-the-badge&label=PROFILE+VISITORS)
-
-""GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)" (https://github.com/prembhatx)
-""Instagram" (https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)" (https://instagram.com/prembhatx)
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=220&section=header&text=PREM%20BHATT&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Code%20%7C%20Explore%20%7C%20Discover&descAlignY=60&descSize=18" /><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=800&color=00D4FF&center=true&vCenter=true&width=700&lines=BCA+Student+%F0%9F%8E%93;Aspiring+Space+Data+Scientist+%F0%9F%8C%8C;Cybersecurity+Enthusiast+%F0%9F%94%90;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Building+Ideas+Into+Reality+%E2%9A%A1" /><br/>"Profile Views" (https://komarev.com/ghpvc/?userna
 
 </div>---
 
