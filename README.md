@@ -21,25 +21,28 @@ I enjoy experimenting with code, exploring scientific datasets and building proj
 
 Programming
 
-"Python" (https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=FFD43B)
-"C" (https://img.shields.io/badge/C-0B1220?style=for-the-badge&logo=c&logoColor=38BDF8)
-"Java" (https://img.shields.io/badge/Java-0B1220?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-"JavaScript" (https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-"VB.NET" (https://img.shields.io/badge/VB.NET-0B1220?style=for-the-badge&logo=dotnet&logoColor=9B8CFF)
+"
+<h2 align="center">⚡ TECH ARSENAL</h2>
 
-Web & Database
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,java,js" height="55"/>
+  <br/>
+  <img src="https://img.shields.io/badge/VB.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="28"/>
+</p>
 
-"HTML5" (https://img.shields.io/badge/HTML5-0B1220?style=for-the-badge&logo=html5&logoColor=E34F26)
-"CSS3" (https://img.shields.io/badge/CSS3-0B1220?style=for-the-badge&logo=css3&logoColor=1572B6)
-"Node.js" (https://img.shields.io/badge/Node.js-0B1220?style=for-the-badge&logo=nodedotjs&logoColor=68A063)
-"SQL" (https://img.shields.io/badge/SQL-0B1220?style=for-the-badge&logo=mysql&logoColor=38BDF8)
+<h3 align="center">Web Development</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,nodejs" height="55"/>
+</p>
 
-Tools
+<h3 align="center">Database & Tools</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,git,github" height="55"/>
+  <br/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white"/>
+</p>
 
-"Git" (https://img.shields.io/badge/Git-0B1220?style=for-the-badge&logo=git&logoColor=F05032)
-"GitHub" (https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=FFFFFF)
-
----
 
 "03" — Current Focus
 
