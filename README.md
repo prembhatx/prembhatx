@@ -13,7 +13,7 @@ I enjoy experimenting with code, exploring scientific datasets and building proj
 - 🌌 Space Science & Astronomy enthusiast
 - 🧠 Exploring Data Science and AI/ML
 - 🔐 Interested in Cybersecurity
-- 🎯 Aspiring Space Data Scientist & Cybersecurity Analyst
+- 🎯 Aspiring Space Data Scientist / Cybersecurity Analyst
 
 ---
 
