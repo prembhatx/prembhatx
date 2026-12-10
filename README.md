@@ -1,6 +1,6 @@
 👨‍💻 Prem Bhatt
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=BCA+Student;Aspiring+Space+Data+Scientist;Cybersecurity+Enthusiast;Exploring+AI+%26+Machine+Learning" alt="Typing SVG" /><br/>Exploring Technology • Building Projects • Understanding the Universe
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=220&section=header&text=PREM%20BHATT&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Code%20%7C%20Explore%20%7C%20Discover&descAlignY=60&descSize=18" /><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=800&color=00D4FF&center=true&vCenter=true&width=700&lines=BCA+Student+%F0%9F%8E%93;Aspiring+Space+Data+Scientist+%F0%9F%8C%8C;Cybersecurity+Enthusiast+%F0%9F%94%90;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Building+Ideas+Into+Reality+%E2%9A%A1" /><br/>"Profile Views" (https://komarev.com/ghpvc/?username=prembhatx&color=00d4ff&style=for-the-badge&label=PROFILE+VISITORS)
 
 ""GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)" (https://github.com/prembhatx)
 ""Instagram" (https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)" (https://instagram.com/prembhatx)
@@ -11,65 +11,55 @@
 
 Hey! I'm Prem Bhatt, a BCA student passionate about programming, technology, astronomy and scientific computing.
 
-I'm interested in exploring how software, artificial intelligence and data science can solve real-world problems.
-
-- 🎓 Currently pursuing Bachelor of Computer Applications (BCA).
-- 💻 Interested in Software Development and Programming.
-- 🌌 Fascinated by Space Science and Astronomy.
-- 🧠 Currently learning Data Science and AI/ML.
-- 🛡️ Exploring Cybersecurity.
-- 🎯 Future Goals: Space Data Scientist & Cybersecurity Analyst.
+- 🎓 Bachelor of Computer Applications (BCA)
+- 💻 Intermediate programming experience
+- 🌌 Interested in Space Science & Astronomy
+- 🧠 Currently learning Data Science and AI/ML
+- 🛡️ Exploring Cybersecurity
+- 🎯 Future Goals: Space Data Scientist & Cybersecurity Analyst
 
 ---
 
-💻 Tech Stack
+⚡ Tech Arsenal
 
-Languages
+Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,c,java,js" />
-</p>Web Development
+<img src="https://skillicons.dev/icons?i=python,c,java,js" />Web Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,nodejs" />
-</p>Database & Tools
+<img src="https://skillicons.dev/icons?i=html,css,nodejs" />Database & Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,git,github" />
-<img src="https://img.shields.io/badge/VB.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-</p>---
+<img src="https://skillicons.dev/icons?i=mysql,git,github" />"VB.NET" (https://img.shields.io/badge/VB.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+"SQL" (https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=database&logoColor=white)
+
+---
 
 🧠 Currently Exploring
 
-- 📊 Data Science
-- 🤖 Artificial Intelligence
-- 🧬 Machine Learning
-- 🔭 Astronomy & Space Data
-- 🔐 Cybersecurity
+<div align="center"><img src="https://skillicons.dev/icons?i=tensorflow,pytorch,react" />Data Science • Artificial Intelligence • Machine Learning • Cybersecurity
 
----
+</div>---
 
 🌌 Featured Project
 
-Galaxy Morphology Classifier — CNN
+🔭 Galaxy Morphology Classifier — CNN
 
-""Galaxy Project" (https://img.shields.io/badge/Explore_Project-GitHub-181717?style=for-the-badge&logo=github)" (https://github.com/prembhatx/Galaxy-Morphology-Classifier-CNN-)
+An astronomy-focused machine learning project that explores galaxy image classification using Convolutional Neural Networks.
 
-A machine learning project focused on galaxy image classification using Convolutional Neural Networks (CNN).
-
-Repository: "Galaxy-Morphology-Classifier-CNN" (https://github.com/prembhatx/Galaxy-Morphology-Classifier-CNN-)
+""Explore Repository" (https://img.shields.io/badge/EXPLORE_PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black)" (https://github.com/prembhatx/Galaxy-Morphology-Classifier-CNN-)
 
 ---
 
-📊 GitHub Analytics
+📊 GitHub Statistics
 
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=prembhatx&show_icons=true&theme=tokyonight&hide_border=true" /><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prembhatx&layout=compact&theme=tokyonight&hide_border=true" /><br/><img width="70%" src="https://streak-stats.demolab.com?user=prembhatx&theme=tokyonight&hide_border=true" /></div>---
+<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=prembhatx&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" /><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prembhatx&layout=compact&theme=tokyonight&hide_border=true" /><br/><br/>
 
-📈 Contribution Activity
+<img width="75%" src="https://streak-stats.demolab.com?user=prembhatx&theme=tokyonight&hide_border=true" /></div>---
 
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=prembhatx&theme=tokyo-night&hide_border=true" width="100%" /></div>---
+⚡ Contribution Graph
 
-🤝 Connect With Me
+<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=prembhatx&bg_color=1a1b27&color=70a5fd&line=00d4ff&point=ffffff&area=true&hide_border=true" width="100%" /></div>---
+
+🌐 Connect With Me
 
 <div align="center"><a href="https://github.com/prembhatx">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -77,6 +67,6 @@ Repository: "Galaxy-Morphology-Classifier-CNN" (https://github.com/prembhatx/Gal
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a><br/><br/>
 
-"Curiosity is where every discovery begins." 🌌
+"Beyond the code, there is a universe waiting to be explored." 🌌
 
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=120&section=footer" /></div>
